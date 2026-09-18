@@ -34,7 +34,7 @@ $ ping -c 4 social.networks
   <a href="https://linkedin.com/in/guilhermesilvadossantos/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117">
   </a>
-  <a href="https://tryhackme.com/p/GuilhermeS.E">
+  <a href="https://tryhackme.com/p/GuilhermeS.">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0D1117">
   </a>
   <a href="https://profile.hackthebox.com/profile/019faf70-49a2-734b-90d1-dab47cd8667b">
